@@ -1,7 +1,7 @@
-# hw01-hello
-
-First JavaScript task using Node.js.
-
-## Environment versions
-- Node.js: v26.14.0
-- Git: git version 2.56.1.windows.2
+```
+Name: elene
+City: rustavi
+Why I learn code: to build my own website
+Today I learned: the computer guesses nothing
+Mentoring day
+```
